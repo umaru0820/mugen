@@ -1,0 +1,10 @@
+lockfile_version: '1'
+generated_at: '2026-07-02T12:30:38.994464+00:00'
+dependencies: []
+local_deployed_files:
+- .agents/skills/bankai
+- .agents/skills/bankai/SKILL.md
+- .github/agents/shinigami.agent.md
+local_deployed_file_hashes:
+  .agents/skills/bankai/SKILL.md: sha256:e9838112dc85fd0dd1fbbafc7f613c0f448db5981e95fa02795add18cd601407
+  .github/agents/shinigami.agent.md: sha256:41a02d577fa1f1d9a3d9cc38ef30998afe39267669995ea4d3aca5e523559042
